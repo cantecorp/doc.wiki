@@ -1,1 +1,1 @@
-Initial page
+Here, all the naming conventions for the stylings
